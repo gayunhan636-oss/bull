@@ -1,0 +1,271 @@
+/* ===== 기본 ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Arial",sans-serif;
+}
+
+body{
+
+    background:#111827;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    color:white;
+
+}
+
+
+/* ===== 메뉴 ===== */
+
+#menu{
+
+    width:500px;
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 0 25px rgba(0,0,0,.5);
+
+}
+
+#menu h1{
+
+    font-size:52px;
+
+    margin-bottom:15px;
+
+}
+
+.subtitle{
+
+    color:#bbbbbb;
+
+    margin-bottom:35px;
+
+}
+
+#nickname{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+}
+
+#startBtn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#22c55e;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+#startBtn:hover{
+
+    transform:scale(1.04);
+
+    background:#16a34a;
+
+}
+
+
+/* ===== 게임 ===== */
+
+#gameContainer{
+
+    display:none;
+
+    position:relative;
+
+}
+
+canvas{
+
+    background:#000;
+
+    border:4px solid white;
+
+    border-radius:12px;
+
+}
+
+
+/* ===== HUD ===== */
+
+#hud{
+
+    position:absolute;
+
+    top:10px;
+
+    left:10px;
+
+    right:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    z-index:100;
+
+}
+
+
+/* ===== 레벨업 ===== */
+
+#levelUp{
+
+    display:none;
+
+    position:absolute;
+
+    width:450px;
+
+    background:#1f2937;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 30px black;
+
+}
+
+#levelUp h2{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.skillBtn{
+
+    display:block;
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.skillBtn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+/* ===== 게임오버 ===== */
+
+#gameOver{
+
+    display:none;
+
+    position:absolute;
+
+    width:450px;
+
+    background:#1f2937;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 30px black;
+
+}
+
+#gameOver h1{
+
+    color:#ef4444;
+
+    margin-bottom:20px;
+
+    font-size:48px;
+
+}
+
+#gameOver button{
+
+    margin-top:25px;
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#22c55e;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
